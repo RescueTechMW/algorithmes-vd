@@ -4,7 +4,7 @@
  * © 2026 – Tous droits réservés
  */
 
-console.log("APP VERSION 28-11-2026 12h00");
+console.log("APP VERSION 29-11-2026 12h00");
 
 // ⚠️ Gestion globale des erreurs
 window.addEventListener("error", function(e) {
@@ -163,7 +163,7 @@ const VD_ALGOS = [
   { id: "pph", ordre: 36, titre: "🩸Hémorragie post-partum", chapitre: "Obstétrique/Gynécologie🤰", source: "VD", image: "images/pph.png", favori: false, notesPlaceholder: "Ex. points de surveillance…" , access: ["PUBLIC"]},
   { id: "cordon", ordre: 37, titre: "🪢 Circulaire du cordon", chapitre: "Obstétrique/Gynécologie🤰", source: "VD", image: "images/cordon.png", favori: false, notesPlaceholder: "Ex. conduite locale…", access: ["PUBLIC"] },
   { id: "anaphylaxie", ordre: 9, titre: "Réaction anaphylactique 🥵", chapitre: "Maladie🤒", source: "VD", images: ["images/anaphylaxie.png","images/Anaphylactique.png"], favori: false, notesPlaceholder: "Ex. adrénaline, surveillance…" , access: ["PUBLIC"]},
-  { id: "antalgie", ordre: 1, titre: "Antalgie VD", chapitre: "💉Antalgie", source: "VD", image: "images/antalgie.png", favori: false, notesPlaceholder: "Ex. posologies terrain, antiémétique, précautions sujet âgé…" , access: ["PUBLIC"]},
+  { id: "antalgie", ordre: 1, titre: "Antalgie VD", chapitre: "💉Antalgie", source: "VD", images: ["images/antalgie.png","images/G_Abdo.png"], favori: false, notesPlaceholder: "Ex. posologies terrain, antiémétique, précautions sujet âgé…" , access: ["PUBLIC"]},
   { id: "acr_bls", ordre: 12, titre: "ACR adulte / BLS 🫀", chapitre: "Maladie🤒", source: "VD", image: "images/acr_bls.png",privateImages: ["images/ACR_CHAT.png"], favori: false, notesPlaceholder: "Ex. checklist équipe, matériel, points de briefing…", access: ["PUBLIC"] },
   { id: "acr_als", ordre: 11, titre: "ACR adulte / ALS 🫀", chapitre: "Maladie🤒", source: "VD", image: "images/acr_als.png",privateImages: ["images/ACR_CHAT.png"], favori: false, notesPlaceholder: "Ex. adrénaline, amiodarone, causes réversibles…" , access: ["PUBLIC"]},
   { id: "acr_stop", ordre: 10, titre: "☠️Arrêt de réanimation🪦", chapitre: "Maladie🤒", source: "VD", images: ["images/acr_arret.png"], favori: false, notesPlaceholder: "Ex. adrénaline, amiodarone, causes réversibles…" , access: ["PUBLIC"]},
@@ -172,7 +172,7 @@ const VD_ALGOS = [
   { id: "brulures", ordre: 19, titre: "🥵 Brûlures 🌡️", chapitre: "Trauma 🤕", source: "VD", images: ["images/brulures.png","images/G_Electrisation.png"], favori: false, notesPlaceholder: "Ex. refroidissement, pansement, surveillance…" , access: ["PUBLIC"]},
   { id: "conv_adulte", ordre: 20, titre: "😵‍💫 Convulsions adulte 🫨", chapitre: "Neuro🧠", source: "VD", image: "images/conv_adulte.png",privateImages: ["images/Convulsions_CHAT.png"], favori: false, notesPlaceholder: "Ex. midazolam, clonazépam…" , access: ["PUBLIC"]},
   { id: "conv_pedia", ordre: 27, titre: "😵‍💫 Convulsions pédiatriques 🌡️", chapitre: "Pédiatrie👶", source: "VD", image: "images/conv_ped_star.png", favori: false, notesPlaceholder: "Ex. glycémie, température, refroidissement…" , access: ["PUBLIC"]},
-  { id: "sca", ordre: 13, titre: "Douleurs thoraciques 🫀 (SCA)", chapitre: "Maladie🤒", source: "VD", image: "images/sca.png", favori: false, notesPlaceholder: "Ex. ECG 12 dérivations, ASA, nitrés…", access: ["PUBLIC"] },
+  { id: "sca", ordre: 13, titre: "Douleurs thoraciques 🫀 (SCA)", chapitre: "Maladie🤒", source: "VD", images: ["images/sca.png","images/G_Thorax.png"], favori: false, notesPlaceholder: "Ex. ECG 12 dérivations, ASA, nitrés…", access: ["PUBLIC"] },
   { id: "resp_adulte", ordre: 14, titre: "Détresse respiratoire adulte 🫁", chapitre: "Maladie🤒", source: "VD", images: ["images/resp_adulte.png","images/G_VAS.png","images/G_VNI_1.png"], favori: false, notesPlaceholder: "Ex. O2, salbutamol, CPAP…" , access: ["PUBLIC"]},
   { id: "resp_pedia", ordre: 28, titre: "🫁 Détresse respiratoire 👶 pédiatrique", chapitre: "Pédiatrie👶", source: "VD", image: "images/resp_pedia.png", favori: false, notesPlaceholder: "Ex. nébulisation, respect position spontanée…" , access: ["PUBLIC"]},
   { id: "choc", ordre: 15, titre: "État de choc", chapitre: "Maladie🤒", source: "VD", images: ["images/choc.png","images/types_de_choc.png"],privateImages: ["images/Etat de choc_CHAT.png"], favori: false, notesPlaceholder: "Ex. RL, TA cible, TXA…" , access: ["PUBLIC"]},
