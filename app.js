@@ -4,7 +4,7 @@
  * © 2026 – Tous droits réservés
  */
 
-console.log("APP VERSION 29-11-2026 12h00");
+console.log("APP VERSION 04-12-2026 12h00");
 
 // ⚠️ Gestion globale des erreurs
 window.addEventListener("error", function(e) {
@@ -170,7 +170,7 @@ const VD_ALGOS = [
   { id: "acr_pedia", ordre: 25, titre: "ACR pédiatrique 🫀", chapitre: "Pédiatrie👶", source: "VD", image: "images/acr_pedia.png", favori: false, notesPlaceholder: "Ex. doses, matériel pédiatrique…" , access: ["PUBLIC"]},
   { id: "nn", ordre: 26, titre: "🍼 Réanimation nouveau-né", chapitre: "Pédiatrie👶", source: "VD", image: "images/nn.png", favori: false, notesPlaceholder: "Ex. matériel, température, ventilation…" , access: ["PUBLIC"]},
   { id: "brulures", ordre: 19, titre: "🥵 Brûlures 🌡️", chapitre: "Trauma 🤕", source: "VD", images: ["images/brulures.png","images/G_Electrisation.png"], favori: false, notesPlaceholder: "Ex. refroidissement, pansement, surveillance…" , access: ["PUBLIC"]},
-  { id: "conv_adulte", ordre: 20, titre: "😵‍💫 Convulsions adulte 🫨", chapitre: "Neuro🧠", source: "VD", image: "images/conv_adulte.png",privateImages: ["images/Convulsions_CHAT.png"], favori: false, notesPlaceholder: "Ex. midazolam, clonazépam…" , access: ["PUBLIC"]},
+  { id: "conv_adulte", ordre: 20, titre: "😵‍💫 Convulsions adulte 🫨", chapitre: "Neuro🧠", source: "VD", images: ["images/conv_adulte.png","images/G_Convulsions.png"],privateImages: ["images/Convulsions_CHAT.png"], favori: false, notesPlaceholder: "Ex. midazolam, clonazépam…" , access: ["PUBLIC"]},
   { id: "conv_pedia", ordre: 27, titre: "😵‍💫 Convulsions pédiatriques 🌡️", chapitre: "Pédiatrie👶", source: "VD", image: "images/conv_ped_star.png", favori: false, notesPlaceholder: "Ex. glycémie, température, refroidissement…" , access: ["PUBLIC"]},
   { id: "sca", ordre: 13, titre: "Douleurs thoraciques 🫀 (SCA)", chapitre: "Maladie🤒", source: "VD", images: ["images/sca.png","images/G_Thorax.png"], favori: false, notesPlaceholder: "Ex. ECG 12 dérivations, ASA, nitrés…", access: ["PUBLIC"] },
   { id: "resp_adulte", ordre: 14, titre: "Détresse respiratoire adulte 🫁", chapitre: "Maladie🤒", source: "VD", images: ["images/resp_adulte.png","images/G_VAS.png","images/G_VNI_1.png"], favori: false, notesPlaceholder: "Ex. O2, salbutamol, CPAP…" , access: ["PUBLIC"]},
